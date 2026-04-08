@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Random Wordlist Generator",
+  "description": "Generate random wordlists to test your password security.",
+  "requestFramePermissions": []
+}
